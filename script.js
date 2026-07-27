@@ -38,6 +38,16 @@ document.addEventListener('DOMContentLoaded', () => {
       pregunta: "3. ¿Qué es un 'sesgo' en la Inteligencia Artificial?",
       opciones: ["Un error de conexión", "Prejuicios o tendencias injustas aprendidas de los datos", "Un virus informático"],
       correcta: 1
+    },
+    {
+      pregunta: "4. ¿Qué es el derecho de autor en relación con el contenido generado por IA?",
+      opciones: ["Todo lo que hace la IA es de tu propiedad automáticamente", "Es un tema legal en debate y se debe dar crédito si es necesario", "La IA no puede crear nada nuevo"],
+      correcta: 1
+    },
+    {
+      pregunta: "5. ¿Cuál es una buena práctica al redactar peticiones (prompts) a una IA?",
+      opciones: ["Usar lenguaje claro, contexto y verificar el resultado", "Dar instrucciones confusas para ponerla a prueba", "Pedirle que resuelva exámenes en tiempo real sin revisar"],
+      correcta: 0
     }
   ];
 
