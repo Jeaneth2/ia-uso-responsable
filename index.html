@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA y Uso Responsable</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Menú de navegación -->
+  <header>
+    <div class="logo">
+      <h2>IA Responsable</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#secciones">Información</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección Inicio -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <h1>Inteligencia Artificial y Uso Responsable</h1>
+      <p>Aprende a utilizar la IA de forma ética, segura y eficiente en tu día a día.</p>
+    </div>
+    <div class="hero-img">
+      <!-- Aquí colocaremos tu imagen principal -->
+      <img src="img/hero-ia.jpg" alt="Ilustración sobre Inteligencia Artificial">
+    </div>
+  </section>
+
+  <!-- Sección de Información (Con buscador) -->
+  <section id="secciones" class="contenido">
+    <h2>Principios del Uso Responsable</h2>
+    
+    <!-- Buscador / Filtro -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar principio o tema (ej. Ética, Privacidad)...">
+    </div>
+
+    <div class="cards-container" id="cardsContainer">
+      <article class="card">
+        <img src="img/etica.jpg" alt="Ética y Transparencia">
+        <h3>Ética y Transparencia</h3>
+        <p>Es fundamental saber cuándo una respuesta o contenido ha sido generado por una IA y verificar sus fuentes.</p>
+      </article>
+
+      <article class="card">
+        <img src="img/privacidad.jpg" alt="Privacidad de Datos">
+        <h3>Privacidad de Datos</h3>
+        <p>No compartas información personal, contraseñas o datos sensibles en chats de inteligencia artificial.</p>
+      </article>
+
+      <article class="card">
+        <img src="img/sesgo.jpg" alt="Sesgos y Veracidad">
+        <h3>Veracidad y Sesgos</h3>
+        <p>La IA puede cometer errores o alucinar datos. Revisa y contrasta siempre la información antes de usarla.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Sección de Quiz / Autoevaluación -->
+  <section id="quiz" class="quiz-section">
+    <h2>Quiz de Autoevaluación</h2>
+    <p>¿Qué tanto sabes sobre el uso ético de la IA?</p>
+    <div id="quiz-container">
+      <!-- Se llenará dinámicamente con JS -->
+    </div>
+  </section>
+
+  <!-- Sección de Contacto -->
+  <section id="contacto" class="contacto-section">
+    <h2>Contacto y Sugerencias</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Tu Nombre" required>
+      <input type="email" placeholder="Tu Correo Electrónico" required>
+      <textarea placeholder="Escribe tu mensaje o duda sobre IA..." rows="4" required></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 - Proyecto Inteligencia Artificial y Uso Responsable</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
