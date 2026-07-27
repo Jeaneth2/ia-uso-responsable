@@ -61,3 +61,5 @@ Proyecto desarrollado como parte de una actividad académica sobre desarrollo we
 ## Repositorio
 
 El proyecto será publicado en GitHub y GitHub Pages al finalizar su desarrollo.
+## Actualización
+Se realizaron mejoras finales al proyecto antes de su publicación.
